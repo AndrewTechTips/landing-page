@@ -5,14 +5,13 @@ body {
     flex-direction: column;
     min-height: 100vh;
     background-color: #0f172a;
-
 }
 
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 7px 50px;
+    padding: 20px 50px;
     background-color: #0f172a;
 }
 
@@ -31,83 +30,93 @@ a {
 
 .right-links {
     display: flex;
-    gap: 20px;
-    font-size: 18px;
+    gap: 30px;
+    font-size: 16px;
     font-family: Arial, Helvetica, sans-serif;   
 }
 
 .hero-section {
     display: flex;
-    padding: 100px;
+    padding: 80px 150px;
     align-items: center;
-    gap: 50px
+    gap: 80px
 }
 
 .hero-text {
     display: flex;
     flex: 1;
     flex-direction: column;
+    max-width: 600px;
 }
 
 .hero-text h1 {
     font-family: Georgia, 'Times New Roman', Times, serif;
-    font-size: 48px;
+    font-size: 56px;
     color: #f9faf8;
     font-weight: 700;
     margin-bottom: 20px;
+    line-height: 1.1;
 }
 
 .hero-text p {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 18px;
     color: #cbd5e1;
-    margin-bottom: 30px;
+    margin-bottom: 40px;
+    line-height: 1.6;
 }
 
 .hero-text button {
     background-color: #d4af37;
     color: #0f172a;
     font-family: Arial, Helvetica, sans-serif;
-    padding: 10px 35px;
+    padding: 15px 40px;
     border: none;
     border-radius: 5px;
+    align-self: flex-start;
+    cursor:pointer;
+    font-weight: bold;
 }
 
 .hero-image {
     display: flex;
     flex: 1;
-    justify-items: center;
+    justify-content: center;
 }
 
 .hero-image img {
     width: 100%;
     height: auto;
-    border-radius: 12px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    max-width: 500px;
 }
 
 .info-section {
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 100px 50px;
 }
 
 .info-section h2 {
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 36px;
     color: #f9faf8;
-    margin-bottom: 40px;
+    margin-bottom: 60px;
 }
 
 .cards-container {
     display: flex;
     gap: 40px;
+    flex-wrap: wrap;    /*In case the screen is smaller , the cards will fall like a stack*/
 }
 
 .card {
     display: flex;
     flex-direction: column;
-    width: 150px;
-    gap: 10px;
+    width: 200px;
+    gap: 12px;
     
 }
 
@@ -115,12 +124,13 @@ a {
     font-family: Arial, Helvetica, sans-serif;
     color: #cbd5e1;
     text-align: center;
-    font-size: 14px;
+    font-size: 15px;
+    line-height: 1.4;
 }
 
 .card img {
     width: 100%;
-    height: 150px;
+    height: 200px;
     object-fit: cover;
     border-radius: 15px;
     border: 2px solid #d4af37;
@@ -129,7 +139,7 @@ a {
 .quote-section {
     display: flex;
     background-color: #1e293b;
-    padding: 80px 100px;
+    padding: 100px 150px;
     justify-content: center;
 }
 
@@ -145,6 +155,7 @@ a {
      font-style: italic;
      color: #e2e8f0;
      line-height: 1.5;
+     margin-bottom: 30px;
 }
 
 .quote-author {
@@ -157,31 +168,37 @@ a {
 
 .cta-section {
     display: flex;
-    padding: 80px;
+    padding: 80px 50px;
     justify-content: center;
 }
 
 .cta-container {
     display: flex;
-    padding: 10px 50px;
+    padding: 35px 60px;
     justify-content: space-between;
     align-items: center;
     background-color: #d4af37;
-    width: 80%;
+    width: 60%;
+    max-width: 900px;
     box-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
-    border-radius: 15px;
+    border-radius: 12px;
+    gap: 30px;
 }
 
 .cta-text h3 {
     font-family: Georgia, 'Times New Roman', Times, serif;
-    font-size: 28px;
+    font-size: 24px;
     color: #0f172a;
+    font-weight: 700;
+    margin: 0 0 5px 0;
 }
 
 .cta-text p {
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 18px;
+    font-size: 16px;
     color: #0f172a;
+    line-height: 1.4;
+    margin: 0;
 }
 
 .cta-button {
@@ -189,10 +206,10 @@ a {
     color: #f9faf8;
     font-family: Arial, Helvetica, sans-serif;
     font-weight: bold;
-    font-size: 18px;
-    padding: 15px 40px;
+    font-size: 16px;
+    padding: 12px 30px;
     border: none;
-    border-radius: 8px;
+    border-radius: 6px;
     cursor: pointer;    /*It shows a pointer instead of classic mouse pointer, when you hover on it*/
 }
 
@@ -204,7 +221,7 @@ footer {
 }
 
 footer p {
-    color: #cbd5e1;
+    color: #64748b;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 14px;
 }
