@@ -5,6 +5,7 @@ body {
     flex-direction: column;
     min-height: 100vh;
     background-color: #0f172a;
+
 }
 
 header {
@@ -100,27 +101,99 @@ a {
 .cards-container {
     display: flex;
     gap: 40px;
-    
 }
 
 .card {
     display: flex;
+    flex-direction: column;
     width: 150px;
-    height: 150px;
-    flex-wrap: wrap;
-    border: 2px solid #d4af37;
-    border-radius: 15px; 
+    gap: 10px;
+    
 }
 
 .card p {
     font-family: Arial, Helvetica, sans-serif;
     color: #cbd5e1;
     text-align: center;
+    font-size: 14px;
 }
 
 .card img {
     width: 100%;
-    height: 100%;
+    height: 150px;
     object-fit: cover;
     border-radius: 15px;
+    border: 2px solid #d4af37;
 }
+
+.quote-section {
+    display: flex;
+    background-color: #1e293b;
+    padding: 80px 100px;
+    justify-content: center;
+}
+
+.quote-container {
+    max-width: 800px;
+    text-align: center;
+}
+
+.quote-text {
+     text-align: center;
+     font-family: Georgia, 'Times New Roman', Times, serif;
+     font-size: 32px;
+     font-style: italic;
+     color: #e2e8f0;
+     line-height: 1.5;
+}
+
+.quote-author {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: right;
+    font-size: 20px;
+    font-weight: bold;
+    color: #d4af37;
+}
+
+.cta-section {
+    display: flex;
+    padding: 80px;
+    justify-content: center;
+}
+
+.cta-container {
+    display: flex;
+    padding: 10px 50px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #d4af37;
+    width: 80%;
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
+    border-radius: 15px;
+}
+
+.cta-text h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 28px;
+    color: #0f172a;
+}
+
+.cta-text p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: #0f172a;
+}
+
+.cta-button {
+    background-color: #0f172a;
+    color: #f9faf8;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;    /*It shows a pointer instead of classic mouse pointer, when you hover on it*/
+}
+
+
